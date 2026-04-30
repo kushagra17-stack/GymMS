@@ -1,0 +1,8 @@
+1|Treadmill|5|Good|2026-03-15|Cardio
+2|Dumbbell Set|20|Good|2026-04-01|Free Weights
+3|Barbell|10|Good|2026-04-01|Free Weights
+4|Bench Press|4|Fair|2026-02-20|Strength
+5|Elliptical|3|Needs Repair|2026-01-10|Cardio
+6|Cable Machine|2|Good|2026-03-28|Strength
+7|Rowing Machine|2|Good|2026-03-10|Cardio
+8|Leg Press|2|Fair|2026-02-05|Strength

@@ -1,0 +1,5 @@
+1|1|Rahul Sharma|4999.0|2026-01-27|Premium|Cash|Paid
+2|2|Priya Singh|1999.0|2026-02-27|Standard|Card|Paid
+3|3|Amit Kumar|999.0|2025-12-27|Basic|UPI|Paid
+4|4|Sneha Patel|7999.0|2026-03-27|Annual|Card|Paid
+5|5|Vikram Rao|4999.0|2025-11-27|Premium|Cash|Paid

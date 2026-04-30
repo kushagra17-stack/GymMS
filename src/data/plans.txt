@@ -1,0 +1,4 @@
+1|Basic|999.0|1|Access to gym floor only
+2|Standard|1999.0|3|Gym + Cardio area + Locker
+3|Premium|4999.0|6|All access + Personal Trainer
+4|Annual|7999.0|12|All access + PT + Diet Plan
